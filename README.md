@@ -1,2 +1,2 @@
 # studystream
-A website for studying together
+A website to study together
